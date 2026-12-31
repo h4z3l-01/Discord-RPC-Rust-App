@@ -88,10 +88,7 @@ For a game and a music player, try **Playing** and **Listening**. You can also c
 Custom pictures load from their saved file paths. Keep the original files in place.
 
 
-
-<img width="654" height="769" alt="image" src="https://github.com/user-attachments/assets/206c5070-7b9c-4814-8c16-5df4043b15dc" />
-
-
+<img width="654" height="769" alt="image" src="https://github.com/user-attachments/assets/206c5070-7b9c-4814-8c16-5df4043b15dc" /> <img width="655" height="761" alt="image" src="https://github.com/user-attachments/assets/732b96b4-1107-4a7a-92b8-823fb1ad6628" />
 
 
 
