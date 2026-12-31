@@ -37,6 +37,10 @@ After setup, double-click the tray icon to reopen settings. Enable **Presence �
 
 The elapsed timer shows how long a session has been running. Daily usage counts only the time an app has focus while you're active. Use **Pause** from the tray menu to stop sharing until you resume.
 
+
+<img width="658" height="758" alt="image" src="https://github.com/user-attachments/assets/cc22c729-489d-47de-81f6-808ac11bedb4" />
+
+
 ## Make each activity your own
 
 In **Profiles**, choose an app and edit **Details** and **State**. For example, if VS Code shows `main.rs - AppPresence - Visual Studio Code`, the template `Coding in {auto}` displays **Coding in AppPresence**.
@@ -55,6 +59,10 @@ Project detection defaults to **Auto**. Choose **Editor** for an unrecognized ed
 
 For Discord artwork, upload images under **Rich Presence → Art Assets** in the Developer Portal. Enter the matching keys in the profile's **Large image key** and **Small image key** fields.
 
+
+<img width="658" height="765" alt="image" src="https://github.com/user-attachments/assets/199aee0f-c6ad-4e6a-9001-ad0da092c165" />
+
+
 ## Share multiple activities
 
 Open **RPC Stack**, choose **Add an open app** for each entry, then select a mode:
@@ -66,6 +74,11 @@ Choose **Edit** beside any app to customize its activity type, templates, projec
 
 For a game and a music player, try **Playing** and **Listening**. You can also choose **Watching**, **Competing**, or **Auto**. Discord controls which activities appear on your profile and may show only one Playing activity. The sent count tells you how many requests Discord accepted.
 
+
+<img width="659" height="773" alt="image" src="https://github.com/user-attachments/assets/8a6800be-8a23-4486-9500-9751dcf777f2" />
+
+
+
 ## Customize the window
 
 - **Appearance:** Choose from five illustrated themes, customize colors and rounded corners, or add a wallpaper with adjustable blur and shading.
@@ -73,6 +86,14 @@ For a game and a music player, try **Playing** and **Listening**. You can also c
 - **Heart image:** Click **Change heart…** to give your friend a separate picture or animated GIF. Click **Use heart** to restore the original.
 
 Custom pictures load from their saved file paths. Keep the original files in place.
+
+
+
+<img width="654" height="769" alt="image" src="https://github.com/user-attachments/assets/206c5070-7b9c-4814-8c16-5df4043b15dc" />
+
+
+
+
 
 ## Privacy and local data
 
@@ -105,3 +126,6 @@ Install the [Rust MSVC toolchain](https://rustup.rs/), Visual Studio Build Tools
 The script runs the tests, builds the standalone executable, and writes `AppPresence.exe.sha256` to the repository root. The Windows build is unsigned, so SmartScreen may display a warning. If a checksum is published with the release, compare it with `Get-FileHash .\AppPresence.exe -Algorithm SHA256` before running the download.
 
 Third-party notices are available in [THIRD-PARTY.txt](THIRD-PARTY.txt) and under **Appearance → Save third-party notices…**.
+
+
+The art used in the prints is Mimi from Typh!
